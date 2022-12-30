@@ -5,7 +5,7 @@
 The PCB consists of only TH components, to make assembly easier. The display is a preassambled OLED PCB, you can get on ebay. It is secured with two spacers.
 
 3D Model
-![3D Model](https://user-images.githubusercontent.com/8393480/210082939-b79c49c0-3e15-45ce-8dc9-7bb4c66cc249.png)
+![3D Model](https://user-images.githubusercontent.com/8393480/210107040-87628a80-94ab-4019-a00c-52e5e1e36b0c.png)
 
 Prototype
 ![Prototype](https://user-images.githubusercontent.com/8393480/210100152-070caab4-eba3-461d-8c32-c9853d769d67.jpg)
