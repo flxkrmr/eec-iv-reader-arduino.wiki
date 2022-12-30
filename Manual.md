@@ -15,6 +15,9 @@ To read the Fault Code, just select the Fault Code Mode. It takes a few seconds 
 
 The KOEO test takes a bit longer to execute. You will recognize some sounds from the car, because it will test some devices and sensors. After execution it will display up to 12 Fault Codes. These can also be translated with table XXX.
 
+
+***
+
 _Deutsch_
 ## Wie man es verwendet?
 
