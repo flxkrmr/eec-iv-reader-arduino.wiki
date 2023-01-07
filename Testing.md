@@ -5,5 +5,9 @@ The Board is developed and tested only with my Ford Mondeo MK1 (1995). It should
 | Fault Code  | Error |
 | ------------- | ------------- |
 | 111  | None |
+| 111 | Spark Plug unplugged  |
+| 111 | Break Fluid Sensor unplugged  |
 | 159  | MAF Sensor unplugged  |
+| 519 | PSP Sensor unplugged  |
+| 118 | ECT Sensor unplugged  |
 | 113 | IAT Sensor unplugged  |
