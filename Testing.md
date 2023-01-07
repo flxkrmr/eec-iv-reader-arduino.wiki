@@ -1,7 +1,7 @@
 ## Disclaimer
-The Board is developed and tested only with my Ford Mondeo MK1 (1995). It should also work with other Fords around these years, but currently I cannot check these.
+The Board is developed and tested only with my Ford Mondeo MK1. It should also work with other Fords around these years, but currently I cannot check these.
 
-## Mondeo MK1
+## Mondeo MK1 GBP 1.6 1995
 | Fault Code  | Error |
 | ------------- | ------------- |
 | 111  | None |
