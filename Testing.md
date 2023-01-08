@@ -1,7 +1,13 @@
 ## Disclaimer
-The Board is developed and tested only with my Ford Mondeo MK1. It should also work with other Fords around these years, but currently I cannot check these.
+The Board is developed and tested only with my Ford Mondeo MK1 and some other ECUs. It should also work with other Fords around these years, but currently I cannot check these.
 
-## Mondeo MK1 GBP 1.6 1995
+## EEC IV Cars
+| Car  | Model | Working |
+| Mondeo | MK1 GBP 1.6 | Yes |
+| Mondeo | MK1 GBP 1.8 | Yes |
+| Sierra | 2.0 | No |
+
+## Mondeo MK1 GBP 1.6 and 1.8 1995
 | Fault Code  | Error |
 | ------------- | ------------- |
 | 111  | None |
