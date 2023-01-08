@@ -1,7 +1,7 @@
 ## Disclaimer
 The Board is developed and tested only with my Ford Mondeo MK1 and some other ECUs. It should also work with other Fords around these years, but currently I cannot check these.
 
-## EEC IV Cars
+## Tested EEC IV Cars
 | Car  | Model | Working |
 | ------------- | ------------- | ------------- |
 | Mondeo | MK1 GBP 1.6 | Yes |
