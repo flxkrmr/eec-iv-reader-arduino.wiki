@@ -3,6 +3,7 @@ The Board is developed and tested only with my Ford Mondeo MK1 and some other EC
 
 ## EEC IV Cars
 | Car  | Model | Working |
+| ------------- | ------------- | ------------- |
 | Mondeo | MK1 GBP 1.6 | Yes |
 | Mondeo | MK1 GBP 1.8 | Yes |
 | Sierra | 2.0 | No |
