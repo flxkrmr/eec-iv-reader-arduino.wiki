@@ -13,6 +13,8 @@ To read the Fault Code, just select the Fault Code Mode. It takes a few seconds 
 
 ### KOEO Test
 
+See Video for warning: https://youtu.be/m5kF-eRLG9o?t=203
+
 The KOEO test takes a bit longer to execute. You will recognize some sounds from the car, because it will test some devices and sensors. After execution it will display up to 12 Fault Codes. These can also be translated with table [Fault Codes](https://github.com/flxkrmr/eec-iv-reader-arduino/wiki/Fault-Codes).
 
 
