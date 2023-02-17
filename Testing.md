@@ -8,9 +8,9 @@ The Board is developed and tested only with my Ford Mondeo MK1 and some other EC
 | Mondeo | MK1 V6 | 1996 | Yes | Car| TODO |
 | Mondeo | MK1 GBP 1.8 | 1996 | Yes | ECU | 95BB-12A650-JB |
 | Sierra | 2.0i | 1989 | No | ECU | 88GB-12A650-C2A |
-| Sierra | MK2 DOHC 120PS | unknown | TODO | ECU | 92GB-12A650-EA |
-| Escort | MK6 1.8 | unknown | TODO | ECU | 94FB-12A650-BB |
-| Escort | MK7 1.6 | unknown | TODO | ECU | 96AB-12A650-KB |
+| Sierra | MK2 DOHC 120PS | unknown | No| ECU | 92GB-12A650-EA |
+| Escort | MK6 1.8 | unknown | Not yet (different baud rate) | ECU | 94FB-12A650-BB |
+| Escort | MK7 1.6 | unknown | Yes| ECU | 96AB-12A650-KB |
 
 ## Car Tests
 ### Mondeo MK1 GBP 1.6  1995
