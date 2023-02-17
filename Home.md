@@ -5,7 +5,7 @@ Welcome to the wiki of the EEC IV Reader for Arduino, a DIY Diagnosis Tool for o
 
 What it can do:
 * Read Fault Codes from old Fords with EEC IV ECUs
-* Run Simple KOEO Tests
+* Run Simple KOEO and KOER Tests
 
 What it can't do:
 * Translate Fault Codes into readable Messages (There is a Table for this)
