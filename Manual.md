@@ -5,17 +5,32 @@ The EEC IV Reader is powered by the supply voltage from the OBD Connector. If yo
 
 It has two modes:
 * Fault Code
-* KOEO Test
+* KOEO/KOER Test
 
 ### Fault Code
 
 To read the Fault Code, just select the Fault Code Mode. It takes a few seconds the establish a connection to the ECU. After this, it will display one Fault Code. Unfortunately it can currently only read one Fault Code. The Fault Code can be translated with table [Fault Codes](https://github.com/flxkrmr/eec-iv-reader-arduino/wiki/Fault-Codes) Keep in mind that all codes are deleted if the ECU is disconnected from the battery, so there is no need to delete Fault Codes like in newer cars.
 
-### KOEO Test
+### KOEO/KOER Test
 
-See Video for warning: https://youtu.be/m5kF-eRLG9o?t=203
+Before you start the test, please make sure following conditions are met:
+* The car is not moving
+* Transmission must be in PARK or NEUTRAL
+* Parking Break is on
 
-The KOEO test takes a bit longer to execute. You will recognize some sounds from the car, because it will test some devices and sensors. After execution it will display up to 12 Fault Codes. These can also be translated with table [Fault Codes](https://github.com/flxkrmr/eec-iv-reader-arduino/wiki/Fault-Codes).
+KOEO (Key on engine off) means your ignition is on, but the engine is not running and KOER (Key on engine running) means your engine is running. You can use the same mode for both types of test, because the EEC IV Reader sends the same request to the ECU. The ECU decides which test to run, depending on the engine running or not.
+
+The KOEO Test takes a bit longer to execute than reading the Fault Codes. You will recognize some sounds from the car, because it will test some devices and sensors. After execution it will display up to 12 Fault Codes. These can also be translated with the table [Fault Codes](https://github.com/flxkrmr/eec-iv-reader-arduino/wiki/Fault-Codes).
+
+The KOER Test takes longer than the KOEO test. It is advised, that the engine is at normal operating temperature, when running the test. When the engine is running, start the test. The engine will rev up to about 1000 rpm. When it revs down again, do the following things:
+* Press and release the break pedal
+* Turn the steering wheel 
+* Press and release the gas pedal. The engine should be running for about 5000 rpm for a short moment
+
+Then wait until the test is done. If you made something wrong, the ECU will tell it. Error code 538 means, there was something wrong in the operating steps. Errors that can happen are:
+* Code 521: Steering wheel was not turned
+* Code 411: rpm was too low
+* Code 412: rpm was too high
 
 
 ***
