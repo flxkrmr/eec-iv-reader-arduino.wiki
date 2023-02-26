@@ -6,7 +6,6 @@ The EEC IV Reader is powered by the supply voltage from the OBD Connector. If yo
 It has three modes:
 * Read Fault Code Memory
 * Run System Test
-* Measure Voltage
 
 ### Read Fault Code Memory
 
