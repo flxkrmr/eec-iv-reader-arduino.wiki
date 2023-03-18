@@ -14,4 +14,15 @@
 |0x11|VBAT|val[0]/16|V|Supply Voltage|
 |0x15|ISCDTY|((val[1] & 0xF) << 8)  \| val[0]|EEC-IV count|Idle speed control duty cycle|
 |0x17|VSBAR| ? |MPH|Filtered vehicle speed|
+|0x1A|BITMAP_0|val[1] & 0x04 | 1 = Canister Purge has non zero duty cycle| |
+| | |val[1] & 0x08 | 1 = A/C clutch is disengaged| |
+| | |val[0] & 0x40 | 1 = Not in neutral or park| |
+| | |val[0] & 0x80 | 1 = Fuel pump on| |
+|0x1B|BITMAP_1|val[1] & 0x01| 1 = Alternate shift mode/overdrive cancel is selected | |
+| | |val[0] & 0x01 | 1 = In closed loop fuel control| |
+| | |val[0] & 0x02 | 1 = Power Steering preassure switch is closed| |
+| | |val[0] & 0x08 | 1 = Driver has selected A/C| |
+| | |val[0] & 0x10 | 1 = Ignition Diagnostic Monitor EEC module input is high| |
+| | |val[0] & 0x20 | 1 = Output AM1 (Air Management 1 solenoid) is on| |
+| | |val[0] & 0x80 | 1 = Output AM2 is on| |
 |0x26|?|?|?|Air Flow Meter?|
