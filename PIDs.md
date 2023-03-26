@@ -7,12 +7,12 @@
 |0x05|0x78|IACT|((val[1] & 0xF) << 8)  \| val[0]|A/D count|ACT Sensor (Air Temperature)|
 |0x06|0x48|IECT|((val[1] & 0xF) << 8)  \| val[0]|A/D count|ECT Sensor (Cooling Temperature)|
 |0x07|0x58|IEGR|((val[1] & 0xF) << 8)  \| val[0]|A/D count|EVP or EPT sensor|
-|0x08|0xA8|IEGO1|(((val[1] & 0xF) << 8)  \| val[0]) / 1000|?|Lambda?|
+|0x08|0xA8|IEGO1|((val[1] & 0xF) << 8)  \| val[0]|A/D count||
 |0x09|0xB8|ITP|((val[1] & 0xF) << 8)  \| val[0]|A/D count; (*4.875 for mV?)|Throttle Position|
 |0x0A|0x88|?|?|?| *Not Used*
 |0x0B|0x98|IVCAL|((val[1] & 0xF) << 8)  \| val[0]|A/D count|Calibration input voltage
 |0x0C|0xE8|FUELPW1|(((val[1] & 0xF) << 8)  \| val[0]) * 4|clock ticks | Fuel Pulsewidth |
-|0x0D|0xF8|?|?|?|Short Fuel Correction
+|0x0D|0xF8|LAMBSE1|(((val[1] & 0xF) << 8)  \| val[0]) / 2048| - |LAMBDA equivalence ratio
 |0x0E|0xC8|APT|val[0]|0xFF = Closed; 0x00 = Partly open; 0x01 = Open | Throttle Mode Flag|
 |0x0F|0xD8|ACT|val[0] * 2| Degrees Fahrenheit | ACT = Air charge temperature |
 |0x10|0x38|ECT|val[0] * 2| Degrees Fahrenheit | ECT = Engine Coolant Temperature |
