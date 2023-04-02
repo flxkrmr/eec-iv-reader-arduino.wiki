@@ -34,7 +34,7 @@
 | | | |val[0] & 0x10 | 1 = Ignition Diagnostic Monitor EEC module input is high| |
 | | | |val[0] & 0x20 | 1 = Output AM1 (Air Management 1 solenoid) is on| |
 | | | |val[0] & 0x80 | 1 = Output AM2 is on| |
-|0x26|0x68|?|?|?|Air Flow Meter?|
+|0x26|0x68|?|((val[1] & 0xF) << 8)|A/D Count|Air Flow Meter|
 |0x27|0x78|LOAD| | |Normalized air charge value|
 |0x28|0x88|KAMRF1| | |Adaptive fuel correction|
 |0x2B|0xB8|RATCH| | |Lowest filtered throttle position
